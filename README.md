@@ -196,4 +196,4 @@ anyone can read them. Start a fresh repo with no shared history.
 
 ## Licence
 
-MIT. Do what you like with it.
+MIT. See [LICENSE](LICENSE).
