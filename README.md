@@ -194,6 +194,13 @@ anyone can read them. Start a fresh repo with no shared history.
 
 ---
 
+## Background
+
+The write-up behind this setup:
+[I got tired of explaining the same context to every AI tool](https://nadvi.me/journal/portable-ai-memory-across-tools/).
+
+---
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
